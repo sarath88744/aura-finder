@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Fallback background */
+body {
+  background-color: #0b0b12;
+  color: white;
+}
+
+/* Tailwind v4 CSS-First Configuration */
+@theme {
+  --animate-scan: scan 1.5s infinite ease-in-out;
+  --animate-fade-in: fadeIn 0.5s ease-out forwards;
+
+  @keyframes scan {
+    0% { top: 0%; }
+    50% { top: 100%; }
+    100% { top: 0%; }
+  }
+
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+  }
+}
